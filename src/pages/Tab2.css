@@ -1,0 +1,16 @@
+.custom-grid {
+  width: 80%; /* 3/5 of the screen width */
+  margin: 0 auto; /* Center the grid */
+  }
+  .custom-col {
+  text-align: center; /* Center content in columns */
+  background-color: #e6e6fa; /* Optional: Add background color for visibility */
+  padding: 5px; /* Optional: Add padding for better spacing */
+  border: 1px solid #d8bfd8;
+  }
+  
+  .custom-col2{
+    text-align: center; /* Center content in columns */
+    padding: 5px; /* Optional: Add padding for better spacing */
+  }
+  
